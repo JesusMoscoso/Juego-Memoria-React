@@ -1,0 +1,11 @@
+html, body, #root {
+  height: 100%;          
+  margin: 0;             
+  padding: 0;           
+  
+  color: white;    
+   background-image: url('./assets/fondo.png');
+  background-size: cover;      /* hace que la imagen cubra todo el fondo */
+  background-position: center; /* centra la imagen */
+     
+}
