@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { IPersonaje } from "../Interfaces/IPersonaje";
 import { obtenerTodosLosPersonajes } from "../services/PersonajesService";
 import TarjetaJuego from "../components/TarjetaJuego";
-import "../juego.css";
+import "../estilos/juego.css";
 
 interface ICarta {
   id: number;

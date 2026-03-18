@@ -4,7 +4,7 @@ html, body, #root {
   padding: 0;           
   
   color: white;    
-   background-image: url('./assets/fondo.png');
+   background-image: url('../assets/fondo.png');
   background-size: cover;      /* hace que la imagen cubra todo el fondo */
   background-position: center; /* centra la imagen */
      

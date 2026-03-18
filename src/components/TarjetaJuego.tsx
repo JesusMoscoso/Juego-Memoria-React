@@ -1,6 +1,6 @@
 import ReactCardFlip from "react-card-flip";
 import back from "../assets/image.png";
-import "../Tarjeta.css";
+import "../estilos/Tarjeta.css";
 
 interface PropsCartaJuego {
   volteada: boolean;

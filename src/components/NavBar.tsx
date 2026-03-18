@@ -1,7 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-
 const NavBar = () => {
   return (
     <div>
@@ -31,6 +30,11 @@ const NavBar = () => {
               <li className="nav-item">
                 <Link className="nav-link" to="/juego">
                   Juego
+                </Link>
+              </li>
+              <li className="nav-item">
+                <Link className="nav-link" to="/preguntas">
+                  Preguntas
                 </Link>
               </li>
             </ul>
